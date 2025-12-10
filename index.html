@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Classe de Herói - Jogo</title>
+</head>
+<body>
+
+    <div class="box">
+
+        <h2>Herói da Aventura</h2>
+
+        <input type="text" id="nome" placeholder="Nome do Herói">
+        <input type="number" id="idade" placeholder="Idade">
+
+        <select id="tipo">
+            <option value="">Selecione o Tipo</option>
+            <option value="mago">Mago</option>
+            <option value="guerreiro">Guerreiro</option>
+            <option value="monge">Monge</option>
+            <option value="ninja">Ninja</option>
+        </select>
+
+        <button onclick="criarHeroi()">Criar Herói e Atacar</button>
+
+        <div class="resultado" id="resultado"></div>
+
+    </div>
+
+   
+
+</body>
+</html>
